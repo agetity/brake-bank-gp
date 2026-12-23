@@ -1,11 +1,11 @@
 # Brake-Bank GP
 
-![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![make.fun rank](https://make.fun/badge/agetity/brake-bank-gp/rank.svg)
-![make.fun reward](https://make.fun/badge/agetity/brake-bank-gp/reward.svg)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/agetity/brake-bank-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/agetity/brake-bank-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 Entry for the make.fun bounty **best-kart-racer-game-20261222-1600**:
-https://make.fun/bounties/best-kart-racer-game-20261222-1600
+https://make.fun/bounty/best-kart-racer-game-20261222-1600
 
 > Brake-Bank GP: braking before corners banks charge, releasing it fires your
 > boost — 8 karts, 3 tracks, 3 laps, 6 items, 2 shortcuts, 2 modes
